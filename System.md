@@ -7,9 +7,12 @@
   - 행운   (Luck) → LCK
 
 - **스탯 계산 방식**
-  - 체력 = 건강 + 힘 + 민첩  
-  - 행동력 = 체력 / n  
-  - 기술 사용 횟수 = (체력 + 정신) / n  
+  - 체력 = 건강 + 힘 + 민첩
+(Stamina) → STA = HP + STR + AGI
+  - 행동력 = 체력 / n
+(Action Points) → AP = STA / n
+  - 기술 사용 횟수 = (체력 + 정신) / n 
+(Skill Points) → SP = (STA + MEN) / n 
 
 - **스탯 보정**
   - 이벤트와 아이템에 의한 보정치 추가 가능  
