@@ -1,15 +1,10 @@
 # 스탯 시스템
 - **스탯 종류와 기능**
-  - 건강
-    (Health) → HP
-  - 힘  
-    (Strength) → STR
-  - 민첩
-    (Agility) → AGI
-  - 정신
-    (Mentality) → MEN
-  - 행운
-    (Luck) → LCK
+  - 건강  (Health) → HP
+  - 힘  (Strength) → STR
+  - 민첩  (Agility) → AGI
+  - 정신  (Mentality) → MEN
+  - 행운   (Luck) → LCK
 
 - **스탯 계산 방식**
   - 체력 = 건강 + 힘 + 민첩  
