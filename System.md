@@ -15,7 +15,8 @@
     (Action Points) → AP = STA / n
   - 기술 사용 횟수 = (체력 + 정신) / n 
 
-    (Skill Points) → SP = (STA + MEN) / n 
+    (Skill Points) → SP = (STA + MEN) / n  
+[n에 대한 설명 추가 필요]
 
 - **스탯 보정**
   - 이벤트와 아이템에 의한 보정치 추가 가능  
