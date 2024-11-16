@@ -1,1 +1,0 @@
-https://github.com/microsoft/TinyTroupe/wiki/Principles-and-mechanisms
