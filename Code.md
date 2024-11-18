@@ -20,7 +20,7 @@ StartDay함수에 의해 dayN시작
   1) **ShowStatus()**  
   2) **OpenInventory()**  
 2. 탐험  
-- **Explore()**
+- **Explore()** [탐험 부분으로..]
 3. NPC와 상호작용 
 - **NpcInteraction()** 
 4. 휴식  
