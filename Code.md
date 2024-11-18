@@ -4,8 +4,8 @@
 ## 게임 시작
 게임 시작 화면에서..  
 1. 새 게임    
-- **SelectCharacter()**
-  - **Story(튜토리얼)** → [참고: System\\캐릭터 설정] → **Combat(튜토리얼 전투)** → **Save()** → **StartDay(세이브)**   
+  - **SelectCharacter()**
+    - **Story(튜토리얼)** → [참고: System\\캐릭터 설정] → **Combat(튜토리얼 전투)** → **Save()** → **StartDay(세이브)**   
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
