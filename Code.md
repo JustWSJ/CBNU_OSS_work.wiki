@@ -17,8 +17,8 @@ StartDay함수에 의해 dayN시작
 캠프에서 시작  
 1. MENU  
 - **Menu()**  
- 1) **ShowStatus()**  
- 2) **OpenInventory()**  
+  1) **ShowStatus()**  
+  2) **OpenInventory()**  
 2. 탐험  
 - **Explore()**
 3. NPC와 상호작용 
