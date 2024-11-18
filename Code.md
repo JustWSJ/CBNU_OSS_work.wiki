@@ -1,4 +1,4 @@
-들어갈 내용: 랜덤 이벤트 in DayN, 
+들어갈 내용: 랜덤 이벤트 in DayN, 엔딩 조건?
 # 게임 기능 호출 순서
 
 ## 게임 시작
@@ -17,14 +17,14 @@ StartDay함수에 의해 dayN시작
 캠프에서 시작  
 1. MENU  
 - **Menu()**  
-  - **ShowStatus()**  
-  - **OpenInventory()**  
+  1) **ShowStatus()**  
+  2) **OpenInventory()**  
 2. 탐험  
 - **Explore()**
 3. NPC와 상호작용 
 - **NpcInteraction()** 
 4. 휴식  
-- **Save()**
+- **Save()** → 다음 날 시작
 
 
 ---
