@@ -3,13 +3,13 @@
 ## 게임 시작
 게임 시작 화면에서..  
 **1. 새 게임**    
-- *SelectCharacter()*
-  - *Story(튜토리얼)*  
-  - [System\\캐릭터 설정] → *combat(튜토리얼 전투)* → *Save()* → *StartDay(save)*   
+- **SelectCharacter()**
+  - **Story(튜토리얼)**  
+  - [참고: System\\캐릭터 설정] → **combat(튜토리얼 전투)** → **Save()** → **StartDay(save)**   
     (day0 종료 및 day1 시작)   
 
 **2. 로드 게임**  
-  - *StartDay(save)*  
+  - **StartDay(save)**  
 ---
 
 StartDay함수에 의해 dayN시작  
