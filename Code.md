@@ -6,7 +6,7 @@
 게임 시작 화면에서..  
 1. 새 게임    
 - **SelectCharacter()**
-  - **Story(튜토리얼)** → 캐릭터 설정 [참고](System#캐릭터-설정) → **Combat(튜토리얼 전투)** [참고](Code#전투) → **Save()** → **StartDay(세이브)**   
+  - **Story(튜토리얼)** → 캐릭터 설정 [캐릭터 설정 시스템](System#캐릭터-설정) → **Combat(튜토리얼 전투)** [전투 참고](Code#전투) → **Save()** → **StartDay(세이브)**   
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
@@ -21,7 +21,7 @@ StartDay함수에 의해 dayN시작
   1) **ShowStatus()**  
   2) **OpenInventory()**  
 2. 탐험  
-- **Explore()** [탐험 부분에서 설명..](Code#탐험)
+- **Explore()** [탐험 참고](Code#탐험)
 3. NPC와 상호작용 
 - **NpcInteraction()** 
 4. 휴식  
