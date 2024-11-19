@@ -158,16 +158,16 @@ StartDay(): dayN 시작 시 호출(Load 기능) / 인수: (세이브 파일), �
 Story(): 스토리 출력 상황에 사용 / 인수: (해당 스토리 파일명), 파일에서 스토리 읽어 들여 출력하도록 함.  
 
 
-[**CollectEvent()**](Code#수집형-이벤트)
-[**Combat()**](Code#전투)
-[**Event()**](Code#랜덤형-이벤트)
-[**Explore()**](Code#탐험)
-[**OpenInventory()**](Code#인벤토리-열기)
-[**Save()**](Code#세이브)
-[**SelectCharacter()**](Code#캐릭터-선택)
-[**ShowStatus()**](Code#스테이터스-표시)
-[**StartDay()**](Code#dayN)
-[**Story()**](Code#스토리-출력)
+[**CollectEvent()**](Code#수집형-이벤트)  
+[**Combat()**](Code#전투)  
+[**Event()**](Code#랜덤형-이벤트)  
+[**Explore()**](Code#탐험)  
+[**OpenInventory()**](Code#인벤토리-열기)  
+[**Save()**](Code#세이브)  
+[**SelectCharacter()**](Code#캐릭터-선택)  
+[**ShowStatus()**](Code#스테이터스-표시)  
+[**StartDay()**](Code#dayN)  
+[**Story()**](Code#스토리-출력)  
 
 <!--[**NpcInteraction()**](Code#Npc와 상호작용)-->
 
