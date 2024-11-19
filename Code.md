@@ -33,8 +33,7 @@ Save함수에 의해 호출
 StartDay함수에 의해 호출, dayN시작   
 
 캠프에서 시작  
-1. MENU  
-- **Menu()**  
+1. MENU    
   1) [**ShowStatus()**](Code#스테이터스-표시)  
   2) [**OpenInventory()**](Code#인벤토리-열기)  
 
@@ -69,10 +68,9 @@ Explore함수에 의해 호출, 탐험 시작
 - 탐험 지도 출력 → 장소 선택 → 장소 진입 → [**Story(장소)**](Code#스토리-출력)   
 → 
 1. 전투형/수집형/랜덤형 이벤트 발생 ([**Combat(장소)**](Code#전투) / [**CollectEvent(장소)**](Code#수집형-이벤트) / [**Event()**](Code#랜덤형-이벤트)) → [**Story(장소_2)**](Code#스토리-출력) → 탐험 종료 (캠프 복귀) → 탐험 완료 저장  
-2. MENU
-- **Menu()**  
-  1) **ShowStatus()**  
-  2) **OpenInventory()**  
+2. MENU  
+  1) [**ShowStatus()**](Code#스테이터스-표시)  
+  2) [**OpenInventory()**](Code#인벤토리-열기)  
 ---
 ### 전투  
 Combat 함수에 의해 호출, 전투 시작  
