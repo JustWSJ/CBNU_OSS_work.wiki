@@ -34,7 +34,8 @@ Explore함수에 의해 탐험 시작
 - 탐험 지도 출력 → 장소 선택 → 장소 진입 → **Story(장소1_1)**   
 → 
 1. 전투형/수집형/랜덤형 이벤트 발생 (**Combat(장소1) [전투 참고](Code#전투), CollectEvent(장소1), Event()**) → **Story(장소1_2)** → 탐험 종료 (캠프 복귀) → 탐험 완료 저장  
-2. **Menu()**  
+2. MENU
+- **Menu()**  
   1) **ShowStatus()**  
   2) **OpenInventory()**  
 ---
