@@ -5,11 +5,11 @@
 ### 게임 시작
 게임 시작 화면에서..  
 1. 새 게임    
-  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-설정) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay(세이브)**](Code#dayN)   
+  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-설정) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay()**](Code#dayN)   
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
-- **StartDay(세이브)**  
+- **StartDay()**  
 ---
 ### 스토리 출력  
 Story함수에 의해 호출  
@@ -25,6 +25,8 @@ SelectCharacter함수에 의해 호출
 ---  
 ### 세이브  
 Save함수에 의해 호출  
+- 세이브 파일 입력 모드 → 세이브 파일에 진행 상태 저장  
+(저장 요소: day, 스탯, 아이템 목록, 탐험 진도 등 저장 (게임을 다시 켜도 그대로 진행이 가능하도록))  
 
 ---
 ### dayN  
@@ -33,12 +35,15 @@ StartDay함수에 의해 호출, dayN시작
 캠프에서 시작  
 1. MENU  
 - **Menu()**  
-  1) **ShowStatus()**  
-  2) **OpenInventory()**  
+  1) [**ShowStatus()**](Code#스테이터스-표시)  
+  2) [**OpenInventory()**](Code#인벤토리-열기)  
+
 2. 탐험  
-- **Explore()** [탐험 참고](Code#탐험)
+- **Explore()** [탐험 참고](Code#탐험)  
+
 3. NPC와 상호작용 
-- **NpcInteraction()** 
+- **NpcInteraction()**  
+
 4. 휴식  
 - **Save()** → 다음 날 시작  
 
