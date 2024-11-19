@@ -5,7 +5,7 @@
 ### 게임 시작
 게임 시작 화면에서..  
 1. 새 게임    
-  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](System#캐릭터-설정) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay(세이브)**](Code#dayN)   
+  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-설정) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay(세이브)**](Code#dayN)   
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
