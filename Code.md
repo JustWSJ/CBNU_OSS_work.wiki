@@ -18,9 +18,11 @@ Story함수에 의해 호출
 ---
 ### 캐릭터 선택  
 SelectCharacter함수에 의해 호출  
+
 ---  
 ### 세이브  
 Save함수에 의해 호출  
+
 ---
 ### dayN  
 StartDay함수에 의해 호출, dayN시작   
