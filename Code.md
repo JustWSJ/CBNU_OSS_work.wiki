@@ -11,19 +11,20 @@
 2. 로드 게임  
 - **StartDay(세이브)**  
 ---
-Story함수에 의해 호출  
 ### 스토리 출력  
+Story함수에 의해 호출  
 [스토리 목록](Story-List#스토리)  
 - 해당 스토리 파일 읽기 → 내용 출력 
 ---
-SelectCharacter함수에 의해 호출  
 ### 캐릭터 선택  
+SelectCharacter함수에 의해 호출  
 ---
-Save함수에 의해 호출  
 ### 세이브  
+Save함수에 의해 호출  
 ---
-StartDay함수에 의해 dayN시작  
-### dayN 
+### dayN  
+StartDay함수에 의해 호출, dayN시작   
+
 캠프에서 시작  
 1. MENU  
 - **Menu()**  
@@ -37,14 +38,14 @@ StartDay함수에 의해 dayN시작
 - **Save()** → 다음 날 시작  
 
 ---
-ShowStatus함수에 의해 호출  
 ### 스테이터스 표시  
+ShowStatus함수에 의해 호출  
 ---
-OpenInventory함수에 의해 호출  
 ### 인벤토리 열기  
+OpenInventory함수에 의해 호출  
 ---
-Explore함수에 의해 탐험 시작  
-### 탐험
+### 탐험  
+Explore함수에 의해 호출, 탐험 시작  
 [탐험 시스템](System#탐험-시스템)
 - 탐험 지도 출력 → 장소 선택 → 장소 진입 → **Story(장소1_1)**   
 → 
@@ -54,8 +55,8 @@ Explore함수에 의해 탐험 시작
   1) **ShowStatus()**  
   2) **OpenInventory()**  
 ---
-Combat 함수에 의해 전투 시작  
 ### 전투  
+Combat 함수에 의해 호출, 전투 시작  
 [전투 시스템](System#전투-시스템)  
 [전투형 이벤트 목록](Event-List#전투형-이벤트)  
 1. 공격
@@ -64,12 +65,18 @@ Combat 함수에 의해 전투 시작
 - **OpenInventory()**
 3. 도망치기
 - **Escape()**  
-
-
+---
+### 공격  
+Attack함수에 의해 호출  
+---
+### 도망치기  
+Escape함수에 의해 호출  
 ---
 ### 수집형 이벤트  
+CollectEvent함수에 의해 호출  
 ---
 ### 랜덤형 이벤트  
+Event함수에 의해 호출  
 ---
 ###
 
