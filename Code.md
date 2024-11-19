@@ -60,7 +60,7 @@ ShowStatus함수에 의해 호출
 ---
 ### 인벤토리 열기  
 OpenInventory함수에 의해 호출  
-[아이템 목록](Item-List#아이템-목록) 
+[아이템 목록](Item-List#아이템-목록)  
 ***돌아가기 선택 전까지 반복해야 함**  
 - 아이템 목록 표시 →
 ```markdown
