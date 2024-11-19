@@ -5,7 +5,7 @@
 ### 게임 시작
 게임 시작 화면에서..  
 1. 새 게임    
-  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-설정) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay()**](Code#dayN)   
+  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-선택) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay()**](Code#dayN)   
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
@@ -137,23 +137,37 @@ NpcInteraction함수에 의해 호출
 
 # 함수 목록(ABC순)  
 
-CollectEvent(): 수집형 이벤트 발생 상황에서 호출 / 인수: (해당 수집 이벤트 조건), 해당 이벤트의 내용을 불러온다. [수집형 이벤트 목록](Event-List#수집형-이벤트)  
+CollectEvent(): 수집형 이벤트 발생 상황에서 호출 / 인수: (해당 수집 이벤트 조건), 해당 이벤트의 내용을 불러온다.  
 
-Combat(): 전투 상황에서 호출 / 인수: (전투 상황명), 전투 상황에 돌입함. [전투 참고](Code#전투)  
+Combat(): 전투 상황에서 호출 / 인수: (전투 상황명), 전투 상황에 돌입함.  
 
-Event(): 랜덤형 이벤트 발생 상황에서 호출 / 목록에 있는 아무 이벤트의 내용을 불러온다. [랜덤형 이벤트 목록](Event-List#랜덤형-이벤트)
+Event(): 랜덤형 이벤트 발생 상황에서 호출 / 목록에 있는 아무 이벤트의 내용을 불러온다.  
 
-Menu(): 전투 상황 이외(캠프, 탐험) 중 호출 / Menu에서 선택 가능한 기능 표시와 선택. [참고](System#메뉴-시스템)  
+Menu(): 전투 상황 이외(캠프, 탐험) 중 호출 / Menu에서 선택 가능한 기능 표시와 선택.  
 
-OpenInventory(): Menu에서 인벤토리 선택 시 호출 / 장비 중인 아이템과 인벤토리의 아이템을 표시하고, 아이템 선택하기(장착 or 사용됨) or 돌아가기 [참고](System#메뉴-시스템)  
+OpenInventory(): Menu에서 인벤토리 선택 시 호출 / 장비 중인 아이템과 인벤토리의 아이템을 표시하고, 아이템 선택하기(장착 or 사용됨) or 돌아가기 
 
-Save(): 진도 저장 시 호출(day넘어갈 때) / 데이터를 저장함. [참고](System#세이브-시스템)   
+Save(): 진도 저장 시 호출(day넘어갈 때) / 데이터를 저장함.    
 
 SelectCharacter(): 새 게임에서 호출 / 스토리->캐릭터 선택->전투->세이브 구성->1일차 넘어가기를 함.   
 
-ShowStatus(): Menu에서 상태 표시 선택 시 호출 / [참고](System#메뉴-시스템)  
+ShowStatus(): Menu에서 상태 표시 선택 시 호출/  
 
 StartDay(): dayN 시작 시 호출(Load 기능) / 인수: (세이브 파일), 세이브 파일의 데이터를 읽고 변수를 맞게 초기화 해준다. 그 후 dayN을 시작함.  
 
 Story(): 스토리 출력 상황에 사용 / 인수: (해당 스토리 파일명), 파일에서 스토리 읽어 들여 출력하도록 함.  
+
+
+[**CollectEvent()**](Code#수집형-이벤트)
+[**Combat()**](Code#전투)
+[**Event()**](Code#랜덤형-이벤트)
+[**Explore()**](Code#탐험)
+[**OpenInventory()**](Code#인벤토리-열기)
+[**Save()**](Code#세이브)
+[**SelectCharacter()**](Code#캐릭터-선택)
+[**ShowStatus()**](Code#스테이터스-표시)
+[**StartDay()**](Code#dayN)
+[**Story()**](Code#스토리-출력)
+
+<!--[**NpcInteraction()**](Code#Npc와 상호작용)-->
 
