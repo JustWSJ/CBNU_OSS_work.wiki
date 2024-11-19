@@ -28,6 +28,12 @@ StartDay함수에 의해 dayN시작
 - **Save()** → 다음 날 시작  
 
 ---
+ShowStatus함수에 의해 호출  
+### 스테이터스 표시  
+---
+OpenInventory함수에 의해 호출  
+### 인벤토리 열기  
+---
 Explore함수에 의해 탐험 시작  
 ### 탐험
 [탐험 시스템](System#탐험-시스템)
