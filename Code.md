@@ -9,7 +9,7 @@
     (day0 종료 및 day1 시작)   
 
 2. 로드 게임  
-- **StartDay()**  
+- [**StartDay()**](Code#dayN)  
 ---
 ### 스토리 출력  
 Story함수에 의해 호출  
@@ -81,11 +81,12 @@ Combat 함수에 의해 호출, 전투 시작
 인수: 전투 목록  
 
 1. 공격
-- **Attack()**
+- [**Attack()**](Code#공격)  
 2. 아이템 사용
-- **OpenInventory()**
+- [**OpenInventory()**](Code#인벤토리-열기)  
 3. 도망치기
-- **Escape()**  
+- [**Escape()**](Code#도망치기)  
+
 ---
 ### 공격  
 Attack함수에 의해 호출  
