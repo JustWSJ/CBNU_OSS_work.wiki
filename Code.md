@@ -45,7 +45,7 @@ StartDay함수에 의해 호출, dayN시작
 - [**Explore()**](Code#탐험)  
 
 3. NPC와 상호작용 
-- [**NpcInteraction()**]  
+- [**NpcInteraction()**](Code#Npc와-상호작용)    
 
 4. 휴식  
 - [**Save()**](Code#세이브) → 다음 날 시작  
@@ -135,7 +135,7 @@ NpcInteraction함수에 의해 호출
 
 ---
 
-# 함수 사용처 / 기능 설명(ABC순)  
+# 함수 목록(ABC순)  
 
 CollectEvent(): 수집형 이벤트 발생 상황에서 호출 / 인수: (해당 수집 이벤트 조건), 해당 이벤트의 내용을 불러온다. [수집형 이벤트 목록](Event-List#수집형-이벤트)  
 
