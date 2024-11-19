@@ -39,13 +39,13 @@ StartDay함수에 의해 호출, dayN시작
   2) [**OpenInventory()**](Code#인벤토리-열기)  
 
 2. 탐험  
-- **Explore()** [탐험 참고](Code#탐험)  
+- [**Explore()**](Code#탐험)  
 
 3. NPC와 상호작용 
-- **NpcInteraction()**  
+- [**NpcInteraction()**]  
 
 4. 휴식  
-- **Save()** → 다음 날 시작  
+- [**Save()**](Code#세이브) → 다음 날 시작  
 
 ---
 ### 스테이터스 표시  
