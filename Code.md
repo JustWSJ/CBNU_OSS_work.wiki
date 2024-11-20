@@ -8,7 +8,7 @@
 > 1. 새 게임    
 > - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-선택) → [**Combat(튜토리얼 전투)**](Code#전투) → [**Save()**](Code#세이브) → [**StartDay()**](Code#dayN)   
 (day0 종료 및 day1 시작)   
-
+> 
 > 2. 로드 게임  
 > - [**StartDay()**](Code#dayN)  
 
@@ -35,21 +35,19 @@ Save함수에 의해 호출
 ### dayN  
 StartDay함수에 의해 호출, dayN시작   
 캠프에서 시작  
-- 가능한 행동들 표시  
-
-1. MENU    
-- 
-  1) [**ShowStatus()**](Code#스테이터스-표시)  
-  2) [**OpenInventory()**](Code#인벤토리-열기)  
-
-2. 탐험  
-- [**Explore()**](Code#탐험)  
-
-3. NPC와 상호작용 
-- [**NpcInteraction()**](Code#Npc와-상호작용)    
-
-4. 휴식  
-- [**Save()**](Code#세이브) → 다음 날 시작  
+> 가능한 행동들 표시  
+> 1. MENU    
+> - 1) [**ShowStatus()**](Code#스테이터스-표시)  
+> - 2) [**OpenInventory()**](Code#인벤토리-열기)  
+> 
+> 2. 탐험  
+> - [**Explore()**](Code#탐험)  
+> 
+> 3. NPC와 상호작용 
+> - [**NpcInteraction()**](Code#Npc와-상호작용)    
+> 
+> 4. 휴식  
+> - [**Save()**](Code#세이브) → 다음 날 시작  
 
 ---
 ### 스테이터스 표시  
