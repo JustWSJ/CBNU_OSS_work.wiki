@@ -52,13 +52,13 @@ StartDay함수에 의해 호출, dayN시작
 ---
 ### 스테이터스 표시  
 ShowStatus함수에 의해 호출  
-- 상태 출력  
-``` diff
-현재 상태:
-- Day (N)
-- HP: 45/60
-- STR/AGI/LCK: 0/0/0
-```  
+> - 상태 출력  
+> ``` diff
+> 현재 상태:
+> - Day (N)
+> - HP: 45/60
+> - STR/AGI/LCK: 0/0/0
+> ```  
 ---
 ### 인벤토리 열기  
 OpenInventory함수에 의해 호출  
