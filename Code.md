@@ -6,9 +6,9 @@
 게임 시작 화면에서..  
 ```
 1. 새 게임    
-  - [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-선택) → [**Combat(튜토리얼 전투)**](Code#전투) →  
+- [**Story(튜토리얼)**](Code#스토리-출력) → [**SelectCharacter()**](Code#캐릭터-선택) → [**Combat(튜토리얼 전투)**](Code#전투) →  
 → [**Save()**](Code#세이브) → [**StartDay()**](Code#dayN)   
-    (day0 종료 및 day1 시작)   
+(day0 종료 및 day1 시작)   
 
 2. 로드 게임  
 - [**StartDay()**](Code#dayN)  
@@ -18,8 +18,9 @@
 Story함수에 의해 호출  
 [스토리 목록](Story-List#스토리)  
 인수: 불러올 스토리
+```
 - 해당 스토리 파일 읽기 → 내용 출력 
-
+```
 ---
 ### 캐릭터 선택  
 SelectCharacter함수에 의해 호출  
