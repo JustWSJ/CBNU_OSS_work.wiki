@@ -38,8 +38,8 @@ StartDay함수에 의해 호출, dayN시작
 > - 가능한 행동들 표시 → 기능 선택   
 > > 1. MENU    
 > > - 기능 선택  
-> > > - 1) [**ShowStatus()**](Code#스테이터스-표시)  
-> > > - 2) [**OpenInventory()**](Code#인벤토리-열기)  
+> > > 1\) [**ShowStatus()**](Code#스테이터스-표시)  
+> > > 2\) [**OpenInventory()**](Code#인벤토리-열기)  
 > 
 > > 2. 탐험  
 > > - [**Explore()**](Code#탐험)  
@@ -82,8 +82,8 @@ Explore함수에 의해 호출, 탐험 시작
 > > 1. 탐험 진행하기 → 전투형/수집형/랜덤형 이벤트 발생 ([**Combat(장소)**](Code#전투) / [**CollectEvent(장소)**](Code#수집형-이벤트) / [**Event()**](Code#랜덤형-이벤트)) → [**Story(장소_2)**](Code#스토리-출력) → 탐험 종료 (캠프 복귀) → 탐험 완료 상태로 업데이트  
 >
 > > 2. MENU → 기능 선택  
-> > > - 1) [**ShowStatus()**](Code#스테이터스-표시)  
-> > > - 2) [**OpenInventory()**](Code#인벤토리-열기)  
+> > > 1\) [**ShowStatus()**](Code#스테이터스-표시)  
+> > > 2\) [**OpenInventory()**](Code#인벤토리-열기)  
 
 ---
 ### 전투  
